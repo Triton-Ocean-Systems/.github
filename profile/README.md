@@ -12,9 +12,9 @@
 
 The ocean is severely under-observed. Sensing is expensive, sensors are isolated, and the data that does get collected is fragmented across incompatible systems and dashboards.
 
-**Triton Ocean Systems** is building the infrastructure to change that: standardized, modular sensing nodes deployed along coastlines, on vessels and offshore, connected to a single software platform that turns raw telemetry into operational intelligence.
+**Triton Ocean Systems** turns fragmented river, bay, and coastal feeds into one clear operating picture. We are building a platform to combine public data with modular sensing nodes for future deployments along coastlines, on vessels and offshore.
 
-We are an early-stage company based in South Florida, starting with coastal deployments along Florida's Gulf and Atlantic coasts.
+We are an early-stage company based in South Florida. Today we publish verified public NOAA and USGS gauge checks across Florida while bench-validating low-cost Triton sensing nodes for community-requested pilot sites.
 
 Triton Ocean Systems is a [Deep Blue Ventures](https://github.com/Deep-Blue-Ventures) company.
 
@@ -25,9 +25,11 @@ Triton Ocean Systems is a [Deep Blue Ventures](https://github.com/Deep-Blue-Vent
 | **Triton SEAVANT** | Ocean-intelligence operator console. A single geospatial operating picture across Triton nodes and external feeds: nodes, vessel traffic, environmental conditions, alerts and history. |
 | **Triton Nodes** | A modular hardware family built on commercial sensors and compute. **BeachNode** for coastlines, marinas and ports. **OceanNode** for offshore stations. **SailNode** to turn vessels into mobile observation platforms. **Ocean Node 001**, our first reference prototype, is in active development. |
 | **Edge + Comms** | On-node inference, event-driven sensing and smart transmission over cellular, LoRa, mesh and satellite, so only what matters leaves the node. |
-| **Triton Coastal** | Our first application: coastal intelligence for Florida communities, starting with sargassum monitoring and response planning. |
+| **Triton Coastal** | Our first application: coastal intelligence for Florida communities, covering flooding, beach conditions, response planning, vessel traffic and sargassum. |
 
 ## How it fits together
+
+The diagram shows the planned system. Triton sensing nodes are in bench validation and are not yet deployed.
 
 ```mermaid
 flowchart LR

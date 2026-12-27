@@ -1,71 +1,82 @@
 <p align="center">
-  <img src="banner.png.png" alt="Triton Ocean Systems: building the distributed intelligence layer for the ocean" width="100%">
-</p>
-
-<p align="center">
-  <b>Persistent, low-cost ocean observation. One network. One operating picture.</b>
+  <b>Clear, real-time visibility into water conditions and flooding.</b>
 </p>
 
 ---
 
-## About us
+## Why we exist
 
-The ocean is severely under-observed. Sensing is expensive, sensors are isolated, and the data that does get collected is fragmented across incompatible systems and dashboards.
+Coastal communities, boaters, and local operators need clear, real-time visibility into water conditions and flooding without waiting for slow reports. Public gauges, weather alerts, and agency cameras already exist, but they are scattered across sites that are hard to read in the moment. People on the water and on the shore need one plain picture of what is happening now.
 
-**Triton Ocean Systems** turns fragmented river, bay, and coastal feeds into one clear operating picture. We are building a platform to combine public data with modular sensing nodes for future deployments along coastlines, on vessels and offshore.
-
-We are an early-stage company based in South Florida. Today we publish verified public NOAA and USGS gauge checks across Florida while bench-validating low-cost Triton sensing nodes for community-requested pilot sites.
+**Triton Ocean Systems** builds that picture. We are an early-stage company based in South Florida. Our main focus right now is **SeaVant**, the coastal and waterway intelligence platform that turns verified public data and community reports into updates people can use.
 
 Triton Ocean Systems is a [Deep Blue Ventures](https://github.com/Deep-Blue-Ventures) company.
 
-## What we're building
+## SeaVant
 
-| | |
+SeaVant is the main product focus. It has four pillars:
+
+| Pillar | What it does |
 |---|---|
-| **Triton SEAVANT** | Ocean-intelligence operator console. A single geospatial operating picture across Triton nodes and external feeds: nodes, vessel traffic, environmental conditions, alerts and history. |
-| **Triton Nodes** | A modular hardware family built on commercial sensors and compute. **BeachNode** for coastlines, marinas and ports. **OceanNode** for offshore stations. **SailNode** to turn vessels into mobile observation platforms. **Ocean Node 001**, our first reference prototype, is in active development. |
-| **Edge + Comms** | On-node inference, event-driven sensing and smart transmission over cellular, LoRa, mesh and satellite, so only what matters leaves the node. |
-| **Triton Coastal** | Our first application: coastal intelligence for Florida communities, covering flooding, beach conditions, response planning, vessel traffic and sargassum. |
+| **SeaVant Live** | Real-time coastal and waterway conditions combining verified public NOAA, USGS, and NWS gauges with 2,100+ live public agency cameras across 47 states. |
+| **Ask SeaVant** | Plain-English answers about local coastal and waterway conditions. |
+| **Community reporting** | Crowdsourced local water, flooding, and hazard reports from people on the ground. |
+| **SeaVant Professional** | Operational visibility and alerts for marinas, HOAs, municipalities, and commercial operators. |
+
+## Live today
+
+SeaVant runs on public agency data today: NOAA, USGS, NWS, and state DOT and coastal agency cameras. Triton hardware is in development and is not deployed in the field.
+
+- Website: [https://triton.blue](https://triton.blue)
+- Live nationwide public cameras: [https://triton.blue/cameras/](https://triton.blue/cameras/)
+- Community waterway reporting: [https://triton.blue/report/](https://triton.blue/report/)
+- Support the mission on Patreon: [https://www.patreon.com/c/TritonOceanSystems](https://www.patreon.com/c/TritonOceanSystems)
+
+## Hardware and platform roadmap
+
+The following hardware and platform work is **in development and not yet deployed**. Triton sensors are not in the field.
+
+| Project | Role | Status |
+|---|---|---|
+| **WaterNet** | Distributed water quality monitoring | In development |
+| **BeachNode** | Fixed coastal environmental observation | In development |
+| **SeaLink** | Modular marine environmental observation. **Node 001** is the first reference prototype under development | In development |
+| **SeaVant** | Coastal and waterway intelligence platform that these systems will feed | Live on public data today |
+| **Triton Atlas** | Geospatial intelligence and visualization | In development alongside SeaVant |
+
+WaterNet, BeachNode, and SeaLink Node 001 are planned to feed SeaVant, with Triton Atlas for maps and geospatial views. Until those systems are deployed, SeaVant continues to run on public agency data and community reports.
 
 ## How it fits together
 
-The diagram shows the planned system. Triton sensing nodes are in bench validation and are not yet deployed.
+Public data and community reports feed SeaVant and Triton Atlas today. Future hardware is shown as in development and is not yet deployed.
 
 ```mermaid
 flowchart LR
-    subgraph Field["In the water"]
-        B["BeachNode"]
-        O["OceanNode"]
-        S["SailNode"]
+    subgraph Live["Live today"]
+        G["Public Data<br/>NOAA, USGS, and NWS gauges"]
+        CAM["Public Agency Cameras"]
+        R["Community Reports"]
     end
-    E["Edge processing<br/>detect, compress, prioritize"]
-    C["Multi-path comms<br/>cellular, LoRa, mesh, satellite"]
-    P["Triton platform<br/>normalize, store, correlate"]
-    X["External feeds<br/>AIS, NOAA, NWS"]
-    V["Triton SEAVANT<br/>operator console"]
-    A["Partner APIs<br/>open schemas"]
-    B --> E
-    O --> E
-    S --> E
-    E --> C --> P
-    X --> P
-    P --> V
-    P --> A
+    subgraph Future["Future Hardware, in development"]
+        W["WaterNet"]
+        B["BeachNode"]
+        S["SeaLink Node 001"]
+    end
+    SV["SeaVant"]
+    AT["Triton Atlas"]
+    G --> SV
+    CAM --> SV
+    R --> SV
+    W --> SV
+    B --> SV
+    S --> SV
+    G --> AT
+    CAM --> AT
+    R --> AT
+    W --> AT
+    B --> AT
+    S --> AT
 ```
-
-## Where we are
-
-- **Now:** building and bench-validating Ocean Node 001, our reference prototype, and developing Triton SEAVANT.
-- **Next:** first field deployment in South Florida, then paid pilots with coastal operators.
-- **Open work:** we publish our data formats openly, starting with the [Triton Observation Schema](https://github.com/Triton-Ocean-Systems/triton-observation-schema).
-
-## Principles
-
-- **Persistent, not periodic.** Continuous observation catches change early.
-- **Edge first.** Process locally, transmit what matters.
-- **Open interfaces.** Common schemas and APIs so data isn't trapped.
-- **Trustworthy data.** Node identity, timestamps, geolocation, calibration metadata and lineage on every observation.
-- **Modular by design.** Sensors, radios and compute are independently replaceable.
 
 ## Repositories
 
@@ -73,19 +84,20 @@ flowchart LR
 |---|---|
 | [**triton-observation-schema**](https://github.com/Triton-Ocean-Systems/triton-observation-schema) | Open JSON Schema for ocean observation records with built-in provenance. Public, Apache-2.0. |
 
-Our core platform, hardware and autonomy repositories (SEAVANT, Ocean Node 001 and its autonomy stack) are private while in active development. Access for partners and investors is available on request.
+Core application and hardware repositories are private while in active development. Partner and investor access is available on request.
 
 ## Work with us
 
-- **Coastal operators, counties and marinas:** interested in a pilot deployment.
-- **Researchers and agencies:** interested in data partnerships or shared infrastructure.
-- **Investors:** interested in the company and our roadmap.
+- **Boaters, residents, and local communities:** use SeaVant Live, Ask SeaVant, and community reporting on [triton.blue](https://triton.blue).
+- **Marinas, HOAs, municipalities, and commercial operators:** ask about SeaVant Professional for operational visibility and alerts.
+- **Researchers and agencies:** interested in data partnerships or shared public feeds.
+- **Investors and partners:** interested in the company and the SeaVant roadmap.
 
-Reach us at **tritonminingco@gmail.com**.
+Reach us at **hello@triton.blue**.
 
 <p>
   <a href="https://www.instagram.com/tritonoceansystems"><img src="https://img.shields.io/badge/Instagram-tritonoceansystems-0a2a43?logo=instagram&logoColor=white" alt="Instagram"></a>
-  <a href="https://www.youtube.com/@TritonMiningCo"><img src="https://img.shields.io/badge/YouTube-Triton-0a2a43?logo=youtube&logoColor=white" alt="YouTube"></a>
+  <a href="https://www.youtube.com/@TritonOceanSystems"><img src="https://img.shields.io/badge/YouTube-TritonOceanSystems-0a2a43?logo=youtube&logoColor=white" alt="YouTube"></a>
 </p>
 
 <sub>© Triton Ocean Systems, a <a href="https://github.com/Deep-Blue-Ventures">Deep Blue Ventures</a> company. All rights reserved.</sub>

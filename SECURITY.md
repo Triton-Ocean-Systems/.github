@@ -6,7 +6,7 @@ Triton Ocean Systems takes the security of its software, devices and data seriou
 
 Please do not open a public issue for security problems.
 
-Report vulnerabilities privately by email to **tritonminingco@gmail.com** with the subject line `SECURITY`. Include:
+Report vulnerabilities privately by email to **hello@triton.blue** with the subject line `SECURITY`. Include:
 
 - The affected repository, product or device
 - A description of the issue and its potential impact
@@ -17,6 +17,6 @@ We will acknowledge your report within 3 business days, keep you updated while w
 
 ## Scope
 
-This policy covers all repositories in the [Triton-Ocean-Systems](https://github.com/Triton-Ocean-Systems) organization, the Triton SEAVANT platform and Triton node hardware and firmware.
+This policy covers all repositories in the [Triton-Ocean-Systems](https://github.com/Triton-Ocean-Systems) organization, SeaVant, triton.blue, and Triton Ocean Systems software and hardware projects.
 
 Please act in good faith: avoid accessing or modifying data that is not yours, avoid degrading service for others, and give us reasonable time to fix an issue before disclosing it publicly.

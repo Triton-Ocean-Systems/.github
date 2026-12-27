@@ -8,7 +8,9 @@
 
 Coastal communities, boaters, and local operators need clear, real-time visibility into water conditions and flooding without waiting for slow reports. Public gauges, weather alerts, and agency cameras already exist, but they are scattered across sites that are hard to read in the moment. People on the water and on the shore need one plain picture of what is happening now.
 
-**Triton Ocean Systems** builds that picture. We are an early-stage company based in South Florida. Our main focus right now is **SeaVant**, the coastal and waterway intelligence platform that turns verified public data and community reports into updates people can use.
+Triton Ocean Systems turns fragmented waterways, rivers, bay, and coastal feeds into one clear operating picture. We are building a platform to combine public data with modular sensing nodes for future deployments along coastlines, on vessels and offshore.
+
+We are an early-stage company based in South Florida. Our main focus right now is **SeaVant**, the coastal and waterway intelligence platform that turns verified public data and community reports into updates people can use.
 
 Triton Ocean Systems is a [Deep Blue Ventures](https://github.com/Deep-Blue-Ventures) company.
 
@@ -25,8 +27,12 @@ SeaVant is the main product focus. It has four pillars:
 
 ## Live today
 
-SeaVant runs on public agency data today: NOAA, USGS, NWS, and state DOT and coastal agency cameras. Triton hardware is in development and is not deployed in the field.
+As of December 26, 2026, SeaVant runs on public agency data: NOAA, USGS, NWS, and state DOT and coastal agency cameras. Triton sensors are in development and not yet deployed.
 
+- Daily US flood and waterway monitoring on verified public NOAA, USGS, and NWS gauges, plus 2,100+ live public agency cameras across 47 states.
+- Community-driven monitoring: 235+ unique community-requested locations across 12 states tracked from resident and boater requests.
+- Regional community expansion: **Triton Europe** ([Facebook](https://www.facebook.com/profile.php?id=61598154268805)) alongside US coastal coverage.
+- Long-form updates and field writing: **Triton Ocean Systems Substack** ([https://tritonoceansystems.substack.com](https://tritonoceansystems.substack.com)) and **Field Notes** ([https://jorgefieldnotes.substack.com](https://jorgefieldnotes.substack.com)).
 - Website: [https://triton.blue](https://triton.blue)
 - Live nationwide public cameras: [https://triton.blue/cameras/](https://triton.blue/cameras/)
 - Community waterway reporting: [https://triton.blue/report/](https://triton.blue/report/)

@@ -1,4 +1,8 @@
 <p align="center">
+  <img src="banner.png.png" alt="Triton Ocean Systems" width="100%">
+</p>
+
+<p align="center">
   <b>Clear, real-time visibility into water conditions and flooding.</b>
 </p>
 
